@@ -1,0 +1,5 @@
+.github/modernize/.runtime/
+__pycache__/
+*.py[cod]
+.venv/
+Arduino_Ultrasonic_Radar_Project_Report.pdf
